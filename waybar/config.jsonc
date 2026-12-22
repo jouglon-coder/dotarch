@@ -18,11 +18,12 @@
   "hyprland/workspaces": {
     "format": "{icon}",
     "format-icons": {
+      "9": "Steam",
       "10": "Telegram"
     }
   },
   "clock": {
-    "format": "{:%H:%M}",
+    "format": "{:%H:%M %d.%m.%Y}",
     "interval": 60,
     "tooltip": true,
     "tooltip-format": "{:%d.%m.%Y}"

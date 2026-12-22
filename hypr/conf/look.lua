@@ -5,20 +5,23 @@ hl.config({
     },
     general = {
         gaps_in  = 2,
+        gaps_in  = 0,
         gaps_out = 4,
-        border_size = 2,
+        gaps_out = 0,
+        border_size = 3,
         col = {
             active_border = "rgba(74a5fdff)",
             inactive_border = "rgba(676767ff)",
         },
         resize_on_border = false,
         allow_tearing = false,
---        layout = "master",
+        layout = "master",
         layout = "dwindle",
     },
 
     decoration = {
         rounding = 8,
+        rounding = 0,
         rounding_power = 10,
         active_opacity   = 1,
         inactive_opacity = 1,
